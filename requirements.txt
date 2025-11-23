@@ -1,0 +1,23 @@
+# Core Computer Vision and Hand Tracking
+opencv-python-headless==4.8.1.78  # OpenCV without GUI dependency
+mediapipe==1.30.0                 # Google MediaPipe for hand/pose tracking
+
+# Serial Communication with Arduino
+pyserial==3.6                     # Serial communication
+
+# Scientific & Numerical Libraries
+numpy==1.26.0                     # Array operations
+scipy==1.12.0                     # Optional: advanced math/filters
+
+# Optional: Data structures and performance utilities
+pandas==2.1.1                     # Optional: for logging & analysis
+matplotlib==3.8.0                 # Optional: for plotting gestures/graphs
+
+# Logging & Debugging
+loguru==0.7.0                     # Advanced logging utility (optional)
+
+# Type hints & validation
+typing-extensions==4.9.0          # Ensure modern typing support
+
+# Performance / Optional acceleration
+opencv-contrib-python==4.8.1.78   # Extra modules if you want advanced filters
